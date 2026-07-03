@@ -537,6 +537,18 @@ nav button:hover::after { transform: scaleX(1); }
   overflow: hidden;
 }
 
+/* Cards decorativos: foto de pattern esmaecida sobre a cor de base */
+.cell-pattern-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: .32;
+  mix-blend-mode: soft-light;
+  pointer-events: none;
+}
+
 /* ─ Photo cells ─ */
 .cell-photo {
   width: 100%; height: 100%;
