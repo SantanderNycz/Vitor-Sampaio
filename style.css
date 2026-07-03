@@ -86,9 +86,10 @@ img { display: block; max-width: 100%; }
 }
 .logo-img {
   width: 40px; height: 40px;
-  object-fit: contain;
-  border-radius: 2px;
+  object-fit: cover;
   transition: opacity .35s ease;
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, black 55%, transparent 78%);
+  mask-image:         radial-gradient(circle at 50% 50%, black 55%, transparent 78%);
 }
 #header.solid .logo-img { opacity: .85; filter: brightness(1.1); }
 
@@ -223,13 +224,13 @@ nav button:hover::after { transform: scaleX(1); }
   to { opacity: 1; transform: scale(1); }
 }
 
-/* Logo dissolves into areia background via radial mask */
+/* Logo dissolves into areia background via circular radial mask */
 .hero-logo-img {
   width: 200px; height: 200px;
-  object-fit: contain;
+  object-fit: cover;
   margin: 0 auto 1.75rem;
-  -webkit-mask-image: radial-gradient(ellipse 78% 78% at 50% 50%, black 45%, transparent 78%);
-  mask-image:         radial-gradient(ellipse 78% 78% at 50% 50%, black 45%, transparent 78%);
+  -webkit-mask-image: radial-gradient(circle at 50% 50%, black 55%, transparent 78%);
+  mask-image:         radial-gradient(circle at 50% 50%, black 55%, transparent 78%);
 }
 
 .hero-eyebrow {
