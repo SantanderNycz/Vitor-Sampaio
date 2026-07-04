@@ -501,16 +501,27 @@ nav button:hover::after { transform: scaleX(1); }
   aspect-ratio: 2 / 1;
 }
 
-/* Em mobile (2 colunas), tira a coluna explícita e não faz span */
+/* Em mobile (2 ou 1 coluna): mantém o efeito "ocupa mais espaço"
+   (span vertical de 2 linhas / horizontal de largura total), só
+   remove o pin de coluna fixo do desktop (que pressupõe 3 colunas)
+   e deixa o auto-placement do grid encaixar dentro de 2/1 colunas */
 @media (max-width: 480px) {
+  /* No desktop o span vertical depende de um vizinho na mesma linha
+     para "ancorar" a altura das 2 linhas via grid-row. Em mobile essa
+     vizinhança muda de forma imprevisível (2 ou 1 coluna, outra ordem
+     de auto-placement), então em vez de depender disso, cada foto
+     vertical vira uma célula autossuficiente com aspect-ratio retrato —
+     continua visualmente "maior" que as quadradas, sem risco de colapsar. */
   .bento-cell.span2,
   .bento-cell.span2-col1,
   .bento-cell.span2-col2,
-  .bento-cell.span2-col3,
-  .bento-cell.hspan2 {
-    aspect-ratio: 1 / 1;
+  .bento-cell.span2-col3 {
     grid-row: span 1;
     grid-column: auto;
+    aspect-ratio: 3 / 4;
+  }
+  .bento-cell.hspan2 {
+    grid-column: 1 / -1;
   }
 }
 
