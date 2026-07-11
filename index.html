@@ -62,7 +62,11 @@
     <div class="header-inner">
 
       <a class="logo-link" href="#" onclick="scrollTop(); return false;">
-        <img class="logo-img" src="public/fotos/VS.jpeg" alt="VS Cerâmica" />
+        <picture>
+          <source type="image/avif" srcset="public/fotos/opt/VS-240.avif" sizes="40px" />
+          <source type="image/webp" srcset="public/fotos/opt/VS-240.webp" sizes="40px" />
+          <img class="logo-img" src="public/fotos/opt/VS-480.jpg" alt="VS Cerâmica" loading="lazy" decoding="async" />
+        </picture>
         <span class="logo-wordmark">Vitor Sampaio</span>
       </a>
 
@@ -124,7 +128,11 @@
     <div class="hero-vignette"></div>
 
     <div class="hero-content">
-      <img class="hero-logo-img" src="public/fotos/VS.jpeg" alt="VS Cerâmica - logo de Vitor Sampaio" />
+      <picture>
+        <source type="image/avif" srcset="public/fotos/opt/VS-240.avif 240w, public/fotos/opt/VS-480.avif 480w" sizes="200px" />
+        <source type="image/webp" srcset="public/fotos/opt/VS-240.webp 240w, public/fotos/opt/VS-480.webp 480w" sizes="200px" />
+        <img class="hero-logo-img" src="public/fotos/opt/VS-480.jpg" alt="VS Cerâmica - logo de Vitor Sampaio" fetchpriority="high" decoding="async" />
+      </picture>
       <p class="hero-eyebrow">Vitor Sampaio</p>
       <h1 class="hero-title title-serif">
         Cerâmica artesanal feita à mão<br>
@@ -154,7 +162,11 @@
 
       <div class="sobre-grid">
         <div class="sobre-img-wrap reveal-left">
-          <img src="public/fotos/about.jpg" alt="Vitor Sampaio ceramista trabalhando no estúdio" />
+          <picture>
+            <source type="image/avif" srcset="public/fotos/opt/about-480.avif 480w, public/fotos/opt/about-960.avif 960w" sizes="(max-width:768px) 90vw, 500px" />
+            <source type="image/webp" srcset="public/fotos/opt/about-480.webp 480w, public/fotos/opt/about-960.webp 960w" sizes="(max-width:768px) 90vw, 500px" />
+            <img src="public/fotos/opt/about-960.jpg" alt="Vitor Sampaio ceramista trabalhando no estúdio" loading="lazy" decoding="async" />
+          </picture>
           <div class="img-accent"></div>
         </div>
 
@@ -198,91 +210,143 @@
         <!-- (r1,c1) -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_113021.png" alt="Escultura de rosto em cerâmica - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_113021-480.avif 480w, public/fotos/opt/IMG_20260525_113021-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_113021-480.webp 480w, public/fotos/opt/IMG_20260525_113021-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_113021-960.jpg" data-full="public/fotos/IMG_20260525_113021.png" alt="Escultura de rosto em cerâmica - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r1,c2) card terracota + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#BE6A41;">
-            <img class="cell-pattern-img" src="public/patterns/pattern1.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern1-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern1-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern1-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r1-r2, c3) foto VERTICAL span 2 -->
         <div class="bento-cell span2 span2-col3">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_113315.png" alt="Peça de cerâmica vertical em fundo escuro - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_113315-480.avif 480w, public/fotos/opt/IMG_20260525_113315-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_113315-480.webp 480w, public/fotos/opt/IMG_20260525_113315-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_113315-960.jpg" data-full="public/fotos/IMG_20260525_113315.png" alt="Peça de cerâmica vertical em fundo escuro - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r2,c1) card tinta + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#1B1714;">
-            <img class="cell-pattern-img" src="public/patterns/pattern2.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern2-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern2-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern2-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r2,c2) -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_113949.png" alt="Rosto esculpido em cerâmica deitado - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_113949-480.avif 480w, public/fotos/opt/IMG_20260525_113949-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_113949-480.webp 480w, public/fotos/opt/IMG_20260525_113949-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_113949-960.jpg" data-full="public/fotos/IMG_20260525_113949.png" alt="Rosto esculpido em cerâmica deitado - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r3,c1) -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_115134.png" alt="Conjunto de xícaras com rostos em cerâmica - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_115134-480.avif 480w, public/fotos/opt/IMG_20260525_115134-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_115134-480.webp 480w, public/fotos/opt/IMG_20260525_115134-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_115134-960.jpg" data-full="public/fotos/IMG_20260525_115134.png" alt="Conjunto de xícaras com rostos em cerâmica - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r3-r4, c2) foto VERTICAL span 2 -->
         <div class="bento-cell span2 span2-col2">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_120933.png" alt="Escultura vertical em cerâmica com texturas orgânicas - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_120933-480.avif 480w, public/fotos/opt/IMG_20260525_120933-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_120933-480.webp 480w, public/fotos/opt/IMG_20260525_120933-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_120933-960.jpg" data-full="public/fotos/IMG_20260525_120933.png" alt="Escultura vertical em cerâmica com texturas orgânicas - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r3,c3) card argila + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#8A6F52;">
-            <img class="cell-pattern-img" src="public/patterns/pattern3.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern3-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern3-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern3-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r4,c1) card terracota + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#BE6A41;">
-            <img class="cell-pattern-img" src="public/patterns/pattern4.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern4-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern4-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern4-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r4,c3) -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_115816.png" alt="Busto masculino com barba em cerâmica - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_115816-480.avif 480w, public/fotos/opt/IMG_20260525_115816-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_115816-480.webp 480w, public/fotos/opt/IMG_20260525_115816-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_115816-960.jpg" data-full="public/fotos/IMG_20260525_115816.png" alt="Busto masculino com barba em cerâmica - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r5,c1) card argila + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#8A6F52;">
-            <img class="cell-pattern-img" src="public/patterns/pattern5.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern5-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern5-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern5-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r5,c2) -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/IMG_20260525_122303.png" alt="Detalhe de peça em cerâmica artesanal - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_122303-480.avif 480w, public/fotos/opt/IMG_20260525_122303-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_122303-480.webp 480w, public/fotos/opt/IMG_20260525_122303-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/IMG_20260525_122303-960.jpg" data-full="public/fotos/IMG_20260525_122303.png" alt="Detalhe de peça em cerâmica artesanal - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r5,c3) card tinta + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#1B1714;">
-            <img class="cell-pattern-img" src="public/patterns/pattern1.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern1-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern1-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern1-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
@@ -300,105 +364,165 @@
         <!-- (r6-r7, c1) foto VERTICAL span 2 -->
         <div class="bento-cell span2 span2-col1">
           <div class="cell-photo">
-            <img src="public/fotos/1782654494531.png" alt="Peça de cerâmica vertical - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654494531-480.avif 480w, public/fotos/opt/1782654494531-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654494531-480.webp 480w, public/fotos/opt/1782654494531-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654494531-960.jpg" data-full="public/fotos/1782654494531.png" alt="Peça de cerâmica vertical - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r6,c2) foto quadrada -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/1782654496294.png" alt="Peça de cerâmica em detalhe - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654496294-480.avif 480w, public/fotos/opt/1782654496294-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654496294-480.webp 480w, public/fotos/opt/1782654496294-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654496294-960.jpg" data-full="public/fotos/1782654496294.png" alt="Peça de cerâmica em detalhe - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r6,c3) card terracota + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#BE6A41;">
-            <img class="cell-pattern-img" src="public/patterns/pattern2.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern2-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern2-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern2-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r7,c2) card tinta + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#1B1714;">
-            <img class="cell-pattern-img" src="public/patterns/pattern3.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern3-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern3-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern3-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r7-r8, c3) foto VERTICAL span 2 -->
         <div class="bento-cell span2 span2-col3">
           <div class="cell-photo">
-            <img src="public/fotos/1782654495363.png" alt="Peça de cerâmica vertical em estúdio - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654495363-480.avif 480w, public/fotos/opt/1782654495363-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654495363-480.webp 480w, public/fotos/opt/1782654495363-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654495363-960.jpg" data-full="public/fotos/1782654495363.png" alt="Peça de cerâmica vertical em estúdio - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r8,c1) card argila + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#8A6F52;">
-            <img class="cell-pattern-img" src="public/patterns/pattern4.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern4-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern4-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern4-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r8,c2) foto quadrada -->
         <div class="bento-cell">
           <div class="cell-photo">
-            <img src="public/fotos/1782654500462.png" alt="Peça de cerâmica em detalhe - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654500462-480.avif 480w, public/fotos/opt/1782654500462-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654500462-480.webp 480w, public/fotos/opt/1782654500462-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654500462-960.jpg" data-full="public/fotos/1782654500462.png" alt="Peça de cerâmica em detalhe - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r9-r10, c1) foto VERTICAL span 2 -->
         <div class="bento-cell span2 span2-col1">
           <div class="cell-photo">
-            <img src="public/fotos/1782654495968.png" alt="Escultura vertical em cerâmica - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654495968-480.avif 480w, public/fotos/opt/1782654495968-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654495968-480.webp 480w, public/fotos/opt/1782654495968-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654495968-960.jpg" data-full="public/fotos/1782654495968.png" alt="Escultura vertical em cerâmica - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r9, c2-c3) foto HORIZONTAL span 2 colunas -->
         <div class="bento-cell hspan2">
           <div class="cell-photo">
-            <img src="public/fotos/1782654498148.png" alt="Peça de cerâmica em composição horizontal - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654498148-480.avif 480w, public/fotos/opt/1782654498148-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 92vw, (max-width:1600px) 66vw, 1000px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654498148-480.webp 480w, public/fotos/opt/1782654498148-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 92vw, (max-width:1600px) 66vw, 1000px" />
+              <img src="public/fotos/opt/1782654498148-960.jpg" data-full="public/fotos/1782654498148.png" alt="Peça de cerâmica em composição horizontal - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r10-r11, c2) foto VERTICAL span 2 — sobe para o topo da coluna -->
         <div class="bento-cell span2 span2-col2">
           <div class="cell-photo">
-            <img src="public/fotos/1782654501111.png" alt="Escultura vertical em cerâmica com texturas - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654501111-480.avif 480w, public/fotos/opt/1782654501111-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654501111-480.webp 480w, public/fotos/opt/1782654501111-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654501111-960.jpg" data-full="public/fotos/1782654501111.png" alt="Escultura vertical em cerâmica com texturas - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r10,c3) card tinta + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#1B1714;">
-            <img class="cell-pattern-img" src="public/patterns/pattern5.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern5-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern5-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern5-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r11,c1) card argila + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#8A6F52;">
-            <img class="cell-pattern-img" src="public/patterns/pattern1.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern1-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern1-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern1-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r11-r12, c3) foto VERTICAL span 2 (mantida) -->
         <div class="bento-cell span2 span2-col3">
           <div class="cell-photo">
-            <img src="public/fotos/1782654502653.png" alt="Peça de cerâmica vertical em detalhe - Vitor Sampaio" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/fotos/opt/1782654502653-480.avif 480w, public/fotos/opt/1782654502653-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/fotos/opt/1782654502653-480.webp 480w, public/fotos/opt/1782654502653-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img src="public/fotos/opt/1782654502653-960.jpg" data-full="public/fotos/1782654502653.png" alt="Peça de cerâmica vertical em detalhe - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r12,c1) card terracota + pattern -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#BE6A41;">
-            <img class="cell-pattern-img" src="public/patterns/pattern2.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern2-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern2-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern2-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
         <!-- (r12,c2) card terracota + pattern — desceu para baixo da foto -->
         <div class="bento-cell">
           <div class="cell-color" style="background:#BE6A41;">
-            <img class="cell-pattern-img" src="public/patterns/pattern3.jpg" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern3-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern3-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern3-960.jpg" alt="" loading="lazy" decoding="async" />
+            </picture>
           </div>
         </div>
 
@@ -458,7 +582,11 @@
     <div class="footer-inner">
 
       <div class="footer-brand">
-        <img src="public/fotos/VS.jpeg" alt="VS Cerâmica" />
+        <picture>
+          <source type="image/avif" srcset="public/fotos/opt/VS-240.avif" sizes="22px" />
+          <source type="image/webp" srcset="public/fotos/opt/VS-240.webp" sizes="22px" />
+          <img src="public/fotos/opt/VS-480.jpg" alt="VS Cerâmica" loading="lazy" decoding="async" />
+        </picture>
         <span>Cerâmica © <span id="year"></span></span>
       </div>
 
@@ -633,7 +761,8 @@
           .replace(/\s*—\s*Vitor Sampaio\s*/gi, '')
           .replace(/\s*—\s*VS Cerâmica\s*/gi, '')
           .trim();
-        openModal(img.src, caption);
+        var full = img.dataset.full || img.currentSrc || img.src;
+        openModal(full, caption);
       });
     });
   </script>

@@ -469,12 +469,9 @@ nav button:hover::after { transform: scaleX(1); }
   gap: 10px;
 }
 
-@media (max-width: 480px) {
-  .bento { grid-template-columns: repeat(2, 1fr); }
-}
-@media (max-width: 320px) {
-  .bento { grid-template-columns: 1fr; }
-}
+/* Desktop (3 colunas): span2/hspan2 usam o truque "vizinho na mesma
+   linha ancora a altura" via aspect-ratio:unset + grid-row/column
+   explícitos — comportamento já validado, NÃO alterar. */
 
 .bento-cell {
   aspect-ratio: 1 / 1;
@@ -486,7 +483,6 @@ nav button:hover::after { transform: scaleX(1); }
 }
 .bento-cell.visible { opacity: 1; transform: translateY(0); }
 
-/* Fotos verticais: desativa aspect-ratio, span 2 linhas, col explícita */
 .bento-cell.span2 {
   aspect-ratio: unset;
   grid-row: span 2;
@@ -495,33 +491,65 @@ nav button:hover::after { transform: scaleX(1); }
 .bento-cell.span2-col2 { grid-column: 2; }
 .bento-cell.span2-col1 { grid-column: 1; }
 
-/* Foto horizontal: ocupa 2 colunas, altura de 1 linha (auto-anchorada) */
 .bento-cell.hspan2 {
   grid-column: 2 / span 2;
   aspect-ratio: 2 / 1;
 }
 
-/* Em mobile (2 ou 1 coluna): mantém o efeito "ocupa mais espaço"
-   (span vertical de 2 linhas / horizontal de largura total), só
-   remove o pin de coluna fixo do desktop (que pressupõe 3 colunas)
-   e deixa o auto-placement do grid encaixar dentro de 2/1 colunas */
+/* ── MOBILE (≤480px, ≤320px) ──────────────────────────
+   O truque de "ancorar via vizinho" usado no desktop depende de
+   qual célula cai na mesma linha — isso muda de forma imprevisível
+   quando o grid reflui pra 2 ou 1 coluna, causando colapsos e
+   desalinhamentos. Em vez disso, a altura de TODAS as linhas do
+   grid mobile vira um valor fixo (via container query units,
+   relativo à largura real do bento), igual à largura de uma coluna.
+   Squares, verticais (2 linhas) e horizontal (2 colunas) resultam
+   automaticamente alinhados, sem depender de conteúdo vizinho. */
 @media (max-width: 480px) {
-  /* No desktop o span vertical depende de um vizinho na mesma linha
-     para "ancorar" a altura das 2 linhas via grid-row. Em mobile essa
-     vizinhança muda de forma imprevisível (2 ou 1 coluna, outra ordem
-     de auto-placement), então em vez de depender disso, cada foto
-     vertical vira uma célula autossuficiente com aspect-ratio retrato —
-     continua visualmente "maior" que as quadradas, sem risco de colapsar. */
+  .bento-wrapper { container-type: inline-size; }
+
+  .bento { grid-template-columns: repeat(2, 1fr); }
+
+  /* altura da linha = largura de 1 coluna (2 colunas, 10px de gap) */
+  .bento { grid-auto-rows: calc((100cqw - 10px) / 2); }
+
+  .bento-cell,
+  .bento-cell.span2,
+  .bento-cell.span2-col1,
+  .bento-cell.span2-col2,
+  .bento-cell.span2-col3,
+  .bento-cell.hspan2 {
+    aspect-ratio: unset; /* grid-auto-rows manda na altura agora */
+  }
+
   .bento-cell.span2,
   .bento-cell.span2-col1,
   .bento-cell.span2-col2,
   .bento-cell.span2-col3 {
-    grid-row: span 1;
-    grid-column: auto;
-    aspect-ratio: 3 / 4;
+    grid-row: span 2;
+    grid-column: auto; /* pin de coluna do desktop não se aplica em 2 colunas */
   }
+
   .bento-cell.hspan2 {
-    grid-column: 1 / -1;
+    grid-row: span 1;
+    grid-column: 1 / -1; /* ocupa as 2 colunas inteiras */
+  }
+}
+
+@media (max-width: 320px) {
+  .bento { grid-template-columns: 1fr; }
+
+  /* 1 coluna: altura da linha = largura total (sem gap interno) */
+  .bento { grid-auto-rows: 100cqw; }
+
+  /* Vertical (span 2 linhas) já fica alta o bastante com 1 coluna —
+     mantém o span. Horizontal, sem vizinho de coluna pra comparar,
+     pode usar proporção própria com segurança (não há risco de
+     desalinhar, já que só existe 1 coluna). */
+  .bento-cell.hspan2 {
+    grid-row: span 1;
+    grid-column: 1;
+    aspect-ratio: 2 / 1;
   }
 }
 
