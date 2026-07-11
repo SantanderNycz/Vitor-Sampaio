@@ -317,24 +317,24 @@
           </div>
         </div>
 
-        <!-- (r5,c1) card argila + pattern -->
-        <div class="bento-cell">
-          <div class="cell-color" style="background:#8A6F52;">
-            <picture>
-              <source type="image/avif" srcset="public/patterns/opt/pattern5-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
-              <source type="image/webp" srcset="public/patterns/opt/pattern5-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
-              <img class="cell-pattern-img" src="public/patterns/opt/pattern5-960.jpg" alt="" loading="lazy" decoding="async" />
-            </picture>
-          </div>
-        </div>
-
-        <!-- (r5,c2) -->
+        <!-- (r5,c1) foto — trocada de posição com o card -->
         <div class="bento-cell">
           <div class="cell-photo">
             <picture>
               <source type="image/avif" srcset="public/fotos/opt/IMG_20260525_122303-480.avif 480w, public/fotos/opt/IMG_20260525_122303-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
               <source type="image/webp" srcset="public/fotos/opt/IMG_20260525_122303-480.webp 480w, public/fotos/opt/IMG_20260525_122303-960.webp 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
               <img src="public/fotos/opt/IMG_20260525_122303-960.jpg" data-full="public/fotos/IMG_20260525_122303.png" alt="Detalhe de peça em cerâmica artesanal - Vitor Sampaio" loading="lazy" decoding="async" />
+            </picture>
+          </div>
+        </div>
+
+        <!-- (r5,c2) card argila + pattern — trocado de posição com a foto -->
+        <div class="bento-cell">
+          <div class="cell-color" style="background:#8A6F52;">
+            <picture>
+              <source type="image/avif" srcset="public/patterns/opt/pattern5-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <source type="image/webp" srcset="public/patterns/opt/pattern5-480.webp 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
+              <img class="cell-pattern-img" src="public/patterns/opt/pattern5-960.jpg" alt="" loading="lazy" decoding="async" />
             </picture>
           </div>
         </div>
@@ -493,8 +493,9 @@
           </div>
         </div>
 
-        <!-- (r11-r12, c3) foto VERTICAL span 2 (mantida) -->
-        <div class="bento-cell span2 span2-col3">
+        <!-- (r11-r12, c3) foto VERTICAL span 2 (mantida no desktop;
+             no mobile troca de lado com os 2 cards abaixo) -->
+        <div class="bento-cell span2 span2-col3 mob-tail-photo">
           <div class="cell-photo">
             <picture>
               <source type="image/avif" srcset="public/fotos/opt/1782654502653-480.avif 480w, public/fotos/opt/1782654502653-960.avif 960w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
@@ -505,7 +506,7 @@
         </div>
 
         <!-- (r12,c1) card terracota + pattern -->
-        <div class="bento-cell">
+        <div class="bento-cell mob-tail-card">
           <div class="cell-color" style="background:#BE6A41;">
             <picture>
               <source type="image/avif" srcset="public/patterns/opt/pattern2-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />
@@ -516,7 +517,7 @@
         </div>
 
         <!-- (r12,c2) card terracota + pattern — desceu para baixo da foto -->
-        <div class="bento-cell">
+        <div class="bento-cell mob-tail-card">
           <div class="cell-color" style="background:#BE6A41;">
             <picture>
               <source type="image/avif" srcset="public/patterns/opt/pattern3-480.avif 480w" sizes="(max-width:320px) 85vw, (max-width:480px) 45vw, (max-width:1600px) 32vw, 500px" />

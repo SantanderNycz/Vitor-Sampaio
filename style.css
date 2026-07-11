@@ -513,6 +513,12 @@ nav button:hover::after { transform: scaleX(1); }
   /* altura da linha = largura de 1 coluna (2 colunas, 10px de gap) */
   .bento { grid-auto-rows: calc((100cqw - 10px) / 2); }
 
+  /* dense: quando um item largo (hspan2) não cabe na linha corrente
+     e pula pra próxima, o auto-placement esparso "encalha" uma célula
+     vazia na coluna que ficou livre antes do pulo. Dense preenche esse
+     buraco com o próximo item pequeno que couber ali, sem deixar gaps. */
+  .bento { grid-auto-flow: row dense; }
+
   .bento-cell,
   .bento-cell.span2,
   .bento-cell.span2-col1,
@@ -534,6 +540,14 @@ nav button:hover::after { transform: scaleX(1); }
     grid-row: span 1;
     grid-column: 1 / -1; /* ocupa as 2 colunas inteiras */
   }
+
+  /* Última trio da galeria: no desktop a foto já é a coluna mais à
+     direita (não há "cards à direita" ali); no mobile o reflow de 2
+     colunas colocava a foto à esquerda e os 2 cards empilhados à
+     direita — troca de lado só aqui, sem mexer no desktop nem nas
+     outras fotos que reusam .span2-col3. */
+  .bento-cell.span2-col3.mob-tail-photo { grid-column: 2; }
+  .bento-cell.mob-tail-card { grid-column: 1; }
 }
 
 @media (max-width: 320px) {
