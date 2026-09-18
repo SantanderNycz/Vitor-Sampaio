@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -12,21 +13,21 @@
   <link rel="canonical" href="https://vitor-sampaio.vercel.app/" />
 
   <!-- Open Graph -->
-  <meta property="og:type"        content="website" />
-  <meta property="og:url"         content="https://vitor-sampaio.vercel.app/" />
-  <meta property="og:locale"      content="pt_BR" />
-  <meta property="og:site_name"   content="VS Cerâmica" />
-  <meta property="og:title"       content="VS Cerâmica | Vitor Sampaio - Cerâmica Artesanal" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://vitor-sampaio.vercel.app/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="VS Cerâmica" />
+  <meta property="og:title" content="VS Cerâmica | Vitor Sampaio - Cerâmica Artesanal" />
   <meta property="og:description" content="Peças únicas de cerâmica artesanal criadas à mão. Esmaltes naturais, torno e modelagem." />
-  <meta property="og:image"       content="https://vitor-sampaio.vercel.app/public/fotos/VS.jpeg" />
-  <meta property="og:image:width"  content="1200" />
+  <meta property="og:image" content="https://vitor-sampaio.vercel.app/public/fotos/vs-transp.png" />
+  <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
 
   <!-- Twitter Card -->
-  <meta name="twitter:card"        content="summary_large_image" />
-  <meta name="twitter:title"       content="VS Cerâmica | Vitor Sampaio" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="VS Cerâmica | Vitor Sampaio" />
   <meta name="twitter:description" content="Peças únicas de cerâmica artesanal criadas à mão." />
-  <meta name="twitter:image"       content="https://vitor-sampaio.vercel.app/public/fotos/VS.jpeg" />
+  <meta name="twitter:image" content="https://vitor-sampaio.vercel.app/public/fotos/vs-transp.png" />
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -53,6 +54,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700&family=Work+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <link rel="shortcut icon" href="./public/fotos/favicon.ico" type="image/x-icon">
 </head>
 
 <body>
@@ -62,11 +64,10 @@
     <div class="header-inner">
 
       <a class="logo-link" href="#" onclick="scrollTop(); return false;">
-        <picture>
-          <source type="image/avif" srcset="public/fotos/opt/VS-240.avif" sizes="40px" />
-          <source type="image/webp" srcset="public/fotos/opt/VS-240.webp" sizes="40px" />
-          <img class="logo-img" src="public/fotos/opt/VS-480.jpg" alt="VS Cerâmica" loading="lazy" decoding="async" />
-        </picture>
+        <span class="logo-media">
+          <img class="logo-img logo-dark" src="public/fotos/vs-transp.png" alt="VS Cerâmica" loading="lazy" decoding="async" />
+          <img class="logo-img logo-white" src="public/fotos/vs-transp-white.png" alt="" aria-hidden="true" loading="lazy" decoding="async" />
+        </span>
         <span class="logo-wordmark">Vitor Sampaio</span>
       </a>
 
@@ -74,31 +75,24 @@
         <button onclick="goTo('#sobre')">Sobre</button>
         <button onclick="goTo('#pecas')">Galeria</button>
         <button onclick="goTo('#contato')">Contato</button>
-        <a class="nav-ig"
-           href="https://www.instagram.com/vitorsampaioceramica/"
-           target="_blank" rel="noopener noreferrer"
-           aria-label="Instagram de Vitor Sampaio Cerâmica">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="2" width="20" height="20" rx="5"/>
-            <circle cx="12" cy="12" r="4"/>
-            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+        <a class="nav-ig" href="https://www.instagram.com/vitorsampaioceramica/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Vitor Sampaio Cerâmica">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
           </svg>
         </a>
       </nav>
 
       <button class="hamburger" id="hamburger" aria-label="Abrir menu" onclick="toggleMenu()">
-        <svg id="icon-menu" width="24" height="24" viewBox="0 0 24 24"
-             fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-          <line x1="3" y1="6" x2="21" y2="6"/>
-          <line x1="3" y1="12" x2="21" y2="12"/>
-          <line x1="3" y1="18" x2="21" y2="18"/>
+        <svg id="icon-menu" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
         </svg>
-        <svg id="icon-close" width="24" height="24" viewBox="0 0 24 24"
-             fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
-             style="display:none">
-          <line x1="18" y1="6" x2="6" y2="18"/>
-          <line x1="6" y1="6" x2="18" y2="18"/>
+        <svg id="icon-close" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" style="display:none">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
         </svg>
       </button>
 
@@ -108,14 +102,11 @@
       <button onclick="goTo('#sobre')">Sobre</button>
       <button onclick="goTo('#pecas')">Galeria</button>
       <button onclick="goTo('#contato')">Contato</button>
-      <a href="https://www.instagram.com/vitorsampaioceramica/"
-         target="_blank" rel="noopener noreferrer"
-         style="display:flex;align-items:center;gap:.5rem;">
-        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
-             stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-          <rect x="2" y="2" width="20" height="20" rx="5"/>
-          <circle cx="12" cy="12" r="4"/>
-          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+      <a href="https://www.instagram.com/vitorsampaioceramica/" target="_blank" rel="noopener noreferrer" style="display:flex;align-items:center;gap:.5rem;">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" />
+          <circle cx="12" cy="12" r="4" />
+          <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
         </svg>
         Instagram
       </a>
@@ -129,9 +120,9 @@
 
     <div class="hero-content">
       <picture>
-        <source type="image/avif" srcset="public/fotos/opt/VS-240.avif 240w, public/fotos/opt/VS-480.avif 480w" sizes="200px" />
-        <source type="image/webp" srcset="public/fotos/opt/VS-240.webp 240w, public/fotos/opt/VS-480.webp 480w" sizes="200px" />
-        <img class="hero-logo-img" src="public/fotos/opt/VS-480.jpg" alt="VS Cerâmica - logo de Vitor Sampaio" fetchpriority="high" decoding="async" />
+        <source type="image/avif" srcset="public/fotos/vs-transp.png 240w, public/fotos/vs-transp.png 480w" sizes="200px" />
+        <source type="image/webp" srcset="public/fotos/vs-transp.png 240w, public/fotos/vs-transp.png 480w" sizes="200px" />
+        <img class="hero-logo-img" src="public/fotos/vs-transp.png" alt="VS Cerâmica - logo de Vitor Sampaio" fetchpriority="high" decoding="async" />
       </picture>
       <p class="hero-eyebrow">Vitor Sampaio</p>
       <h1 class="hero-title title-serif">
@@ -146,11 +137,9 @@
 
     <div class="scroll-hint" onclick="goTo('#sobre')">
       <span>Rolar</span>
-      <svg class="scroll-arrow" width="20" height="20" viewBox="0 0 24 24"
-           fill="none" stroke="#8A6F52" stroke-width="1.5"
-           stroke-linecap="round" stroke-linejoin="round">
-        <line x1="12" y1="4" x2="12" y2="20"/>
-        <polyline points="18 14 12 20 6 14"/>
+      <svg class="scroll-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A6F52" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+        <line x1="12" y1="4" x2="12" y2="20" />
+        <polyline points="18 14 12 20 6 14" />
       </svg>
     </div>
   </section>
@@ -538,24 +527,20 @@
       <h2 class="contato-h2 title-serif reveal">Siga o trabalho<br><em>de perto.</em></h2>
 
       <div class="contato-simples reveal">
-        <p class="contato-quote">"A cerâmica é a única poesia que pode ser tocada."</p>
         <div class="contato-links">
-          <a class="info-link contato-link-item"
-             href="https://www.instagram.com/vitorsampaioceramica/"
-             target="_blank" rel="noopener noreferrer">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none"
-                 stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-              <rect x="2" y="2" width="20" height="20" rx="5"/>
-              <circle cx="12" cy="12" r="4"/>
-              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+          <a class="info-link contato-link-item" href="https://www.instagram.com/vitorsampaioceramica/" target="_blank" rel="noopener noreferrer">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
             </svg>
             @vitorsampaioceramica
           </a>
-          <a class="info-link contato-link-item"
-             href="mailto:contato@vsceramica.com.br">
+          <a class="info-link contato-link-item" href="mailto:contato@vsceramica.com.br">
             contato@vsceramica.com.br
           </a>
         </div>
+        <p class="contato-quote">"A cerâmica é a única poesia que pode ser tocada."</p>
       </div>
     </div>
   </section>
@@ -573,7 +558,7 @@
       <div class="modal-zoom-bar">
         <button class="modal-zoom-btn" id="btn-zoom-out" aria-label="Zoom out">&#x2212;</button>
         <span id="zoom-level" class="zoom-level-label">100%</span>
-        <button class="modal-zoom-btn" id="btn-zoom-in"  aria-label="Zoom in">&#x2B;</button>
+        <button class="modal-zoom-btn" id="btn-zoom-in" aria-label="Zoom in">&#x2B;</button>
       </div>
     </div>
   </div>
@@ -584,29 +569,24 @@
 
       <div class="footer-brand">
         <picture>
-          <source type="image/avif" srcset="public/fotos/opt/VS-240.avif" sizes="22px" />
-          <source type="image/webp" srcset="public/fotos/opt/VS-240.webp" sizes="22px" />
-          <img src="public/fotos/opt/VS-480.jpg" alt="VS Cerâmica" loading="lazy" decoding="async" />
+          <source type="image/avif" srcset="public/fotos/vs-transp-white.png" sizes="22px" />
+          <source type="image/webp" srcset="public/fotos/vs-transp-white.png" sizes="22px" />
+          <img src="public/fotos/vs-transp-white.png" alt="VS Cerâmica" loading="lazy" decoding="async" />
         </picture>
         <span>Cerâmica © <span id="year"></span></span>
       </div>
 
       <div class="footer-links">
-        <a class="footer-ig"
-           href="https://www.instagram.com/vitorsampaioceramica/"
-           target="_blank" rel="noopener noreferrer">
-          <svg width="13" height="13" viewBox="0 0 24 24" fill="none"
-               stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
-            <rect x="2" y="2" width="20" height="20" rx="5"/>
-            <circle cx="12" cy="12" r="4"/>
-            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none"/>
+        <a class="footer-ig" href="https://www.instagram.com/vitorsampaioceramica/" target="_blank" rel="noopener noreferrer">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" />
+            <circle cx="12" cy="12" r="4" />
+            <circle cx="17.5" cy="6.5" r="0.5" fill="currentColor" stroke="none" />
           </svg>
           @vitorsampaioceramica
         </a>
         <div class="footer-divider"></div>
-        <a class="footer-void"
-           href="https://void-studio-vs.vercel.app/"
-           target="_blank" rel="noopener noreferrer">
+        <a class="footer-void" href="https://void-studio-vs.vercel.app/" target="_blank" rel="noopener noreferrer">
           Desenvolvido por Void Studio
         </a>
       </div>
@@ -634,20 +614,20 @@
 
     /* ── mobile menu ── */
     var mobileNav = document.getElementById('mobile-nav');
-    var iconMenu  = document.getElementById('icon-menu');
+    var iconMenu = document.getElementById('icon-menu');
     var iconClose = document.getElementById('icon-close');
-    var menuOpen  = false;
+    var menuOpen = false;
 
     function toggleMenu() {
       menuOpen = !menuOpen;
       mobileNav.classList.toggle('open', menuOpen);
-      iconMenu.style.display  = menuOpen ? 'none' : '';
-      iconClose.style.display = menuOpen ? ''     : 'none';
+      iconMenu.style.display = menuOpen ? 'none' : '';
+      iconClose.style.display = menuOpen ? '' : 'none';
     }
     function closeMobileMenu() {
       menuOpen = false;
       mobileNav.classList.remove('open');
-      iconMenu.style.display  = '';
+      iconMenu.style.display = '';
       iconClose.style.display = 'none';
     }
 
@@ -670,25 +650,25 @@
 
     /* ── Modal ──────────────────────────────────────────── */
     var modalOverlay = document.getElementById('modal');
-    var modalImg     = document.getElementById('modal-img');
+    var modalImg = document.getElementById('modal-img');
     var modalCaption = document.getElementById('modal-caption');
-    var modalStage   = document.getElementById('modal-stage');
-    var zoomLabel    = document.getElementById('zoom-level');
-    var btnZoomIn    = document.getElementById('btn-zoom-in');
-    var btnZoomOut   = document.getElementById('btn-zoom-out');
+    var modalStage = document.getElementById('modal-stage');
+    var zoomLabel = document.getElementById('zoom-level');
+    var btnZoomIn = document.getElementById('btn-zoom-in');
+    var btnZoomOut = document.getElementById('btn-zoom-out');
     var scale = 1;
     var MIN_SCALE = 0.5, MAX_SCALE = 4, STEP = 0.3;
 
     function updateZoom() {
       modalImg.style.transform = 'scale(' + scale.toFixed(2) + ')';
-      zoomLabel.textContent    = Math.round(scale * 100) + '%';
-      btnZoomIn.disabled       = scale >= MAX_SCALE;
-      btnZoomOut.disabled      = scale <= MIN_SCALE;
+      zoomLabel.textContent = Math.round(scale * 100) + '%';
+      btnZoomIn.disabled = scale >= MAX_SCALE;
+      btnZoomOut.disabled = scale <= MIN_SCALE;
       modalStage.classList.toggle('zoomed', scale > 1);
       /* expand wrap so scrollbars appear when zoomed */
       var nat = modalImg.naturalWidth || 800;
       var natH = modalImg.naturalHeight || 800;
-      modalImg.parentElement.style.width  = Math.round(nat  * scale) + 'px';
+      modalImg.parentElement.style.width = Math.round(nat * scale) + 'px';
       modalImg.parentElement.style.height = Math.round(natH * scale) + 'px';
     }
 
@@ -702,14 +682,14 @@
       modalImg.src = src;
       modalImg.alt = caption;
       modalCaption.textContent = caption;
-      modalImg.parentElement.style.width  = '';
+      modalImg.parentElement.style.width = '';
       modalImg.parentElement.style.height = '';
       modalImg.style.transform = 'scale(1)';
       zoomLabel.textContent = '100%';
-      btnZoomIn.disabled  = false;
+      btnZoomIn.disabled = false;
       btnZoomOut.disabled = false;
       modalStage.scrollLeft = 0;
-      modalStage.scrollTop  = 0;
+      modalStage.scrollTop = 0;
       modalStage.classList.remove('zoomed');
       modalOverlay.classList.add('open');
       document.body.style.overflow = 'hidden';
@@ -737,7 +717,7 @@
     });
 
     /* zoom buttons */
-    btnZoomIn.addEventListener('click',  function () { setScale(scale + STEP); });
+    btnZoomIn.addEventListener('click', function () { setScale(scale + STEP); });
     btnZoomOut.addEventListener('click', function () { setScale(scale - STEP); });
 
     /* scroll wheel zoom */
@@ -769,4 +749,5 @@
   </script>
 
 </body>
+
 </html>
