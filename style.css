@@ -372,6 +372,17 @@ nav button:hover::after {
   margin: 0 auto 3rem;
 }
 
+/* Mobile: título em 2 linhas (evita a órfã "mão" numa 3ª linha).
+   Tamanho fluido em vw calibrado para "Cerâmica artesanal feita à mão"
+   caber numa linha de 320px a 480px. Fica depois da regra base para
+   vencer na cascata (media query não aumenta especificidade). */
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: clamp(1.25rem, 6.4vw, 1.6rem);
+    margin-bottom: 2.5rem;
+  }
+}
+
 .hero-ctas {
   display: flex;
   gap: 2.75rem;
@@ -987,6 +998,23 @@ nav button:hover::after {
   width: 1px;
   height: 12px;
   background: rgba(138, 111, 82, 0.35);
+}
+
+/* Mobile: empilha marca e links; sem divisor vertical pendurado */
+@media (max-width: 480px) {
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.1rem;
+  }
+  .footer-links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.65rem;
+  }
+  .footer-divider {
+    display: none;
+  }
 }
 
 /* ── SCROLL REVEAL ─────────────────────────────────── */

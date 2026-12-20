@@ -1,0 +1,26 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-20T12:04:48.427Z",
+        "reason": "modal #modal-img is JS-populated lightbox (src set on open); empty src is intentional, predates session"
+      },
+      {
+        "rule": "italic-serif-display",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-20T12:04:48.546Z",
+        "reason": "brand's custom Lyte Serif italic on hero 'peça por peça'; editorial register for ceramics portfolio, predates session"
+      }
+    ]
+  }
+}
